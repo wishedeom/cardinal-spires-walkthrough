@@ -1,6 +1,8 @@
 {
   "engine": "Godot 4.4.1",
+  "occlusion_culling": true,
+  "entry": "cardinal_spires.tscn",
   "name": "Cardinal Spires",
-  "pack_sha256": "3a9470d3127227c3c7f7c5a617f2a641a8983de861a726563417075e9e297295",
-  "entry": "cardinal_spires.tscn"
+  "pack_sha256": "c9ace37adc91544f2197e34f6fb4e8fad9e33f08ab753dd169570ffa2767781e",
+  "wasm_sha256": "0f09ecee706f5db35a01c4fdf9dae429f1a7eefd18e519f8be4d15c92ce3d8c6"
 }
