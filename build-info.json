@@ -1,6 +1,6 @@
 {
-  "pack_sha256": "83e6594289ffb429b60501c485b902e8aba6229b7fa752bb6a01c8829decfb85",
-  "entry": "cardinal_spires.tscn",
   "engine": "Godot 4.4.1",
-  "name": "Cardinal Spires"
+  "name": "Cardinal Spires",
+  "pack_sha256": "3a9470d3127227c3c7f7c5a617f2a641a8983de861a726563417075e9e297295",
+  "entry": "cardinal_spires.tscn"
 }
